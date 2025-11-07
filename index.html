@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRC Portal System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: url("back src.jpg");
+      background-size: cover;
+      background-position: center center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      height: 100vh;
+      margin: 0;
+    }
+    .center{
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 5%;
+    }
+    .login-box {
+      background-color: rgba(0, 0, 0, 0.75);
+      border-radius: 10px;
+      padding: 40px;
+      width: 80%;
+      max-width: 350px;
+      margin: 100px auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box text-center">
+    <h2 class="text-warning mb-4"><font color="White">Login</font></h2>
+    <form action="dashboard.html" method="get">
+
+      <div class="mb-3">
+        <input 
+          type="text" 
+          class="form-control text-left" 
+          name="username" 
+          placeholder="Enter your Username" 
+          pattern="user" 
+          title="Username must be: user"
+          required>
+      </div>
+
+      <div class="mb-3">
+        <input 
+          type="password" 
+          class="form-control text-left" 
+          name="password" 
+          placeholder="Enter your Password" 
+          pattern="1234" 
+          title="Password must be: 1234"
+          required>
+      </div>
+
+      <a href="dashboard.html" class="btn btn-success w-100 mb-2">Login</a>
+    </form>
+    <a href="admin-login.html" class="btn btn-danger w-100 mb-2">Admin Login</a>
+    <a href="register.html" class="btn btn-outline-light w-100 mb-2">Register Account</a>
+    <a href="forgot-password.html" class="btn btn-warning w-100">Forgot Password?</a>
+  </div>
+</body>
+</html>
